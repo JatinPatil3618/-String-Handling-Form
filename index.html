@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>String Handling Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>String Handling Form</h2>
+    <form id="stringForm">
+      <label for="name">Enter Your Name:</label>
+      <input type="text" id="name" placeholder="Enter Name" required>
+
+      <label for="address">Enter Your Address:</label>
+      <input type="text" id="address" placeholder="Enter Address" required>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="results" id="results" style="display:none;">
+      <h3>Results:</h3>
+      <p><strong>Original Name:</strong> <span id="originalName"></span></p>
+      <p><strong>Padded Name:</strong> <span id="paddedName"></span></p>
+      <p><strong>Capitalized Name:</strong> <span id="capitalizedName"></span></p>
+      <p><strong>Name to Array:</strong> <span id="nameArray"></span></p>
+      <hr>
+      <p><strong>Original Address:</strong> <span id="originalAddress"></span></p>
+      <p><strong>Reversed Address:</strong> <span id="reversedAddress"></span></p>
+      <p><strong>Split Address (by space/comma/dot/dash):</strong> <span id="splitAddress"></span></p>
+      <p><strong>Contains 'Street'?:</strong> <span id="containsStreet"></span></p>
+      <p><strong>Starts with 'No'?:</strong> <span id="startsNo"></span></p>
+      <p><strong>Ends with 'India'?:</strong> <span id="endsIndia"></span></p>
+      <p><strong>Replace 'road' with 'Rd.':</strong> <span id="replaceRoad"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
